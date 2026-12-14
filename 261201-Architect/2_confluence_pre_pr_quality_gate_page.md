@@ -30,7 +30,7 @@
 
 ### 3.1 진입점 (2-Track)
 - **`/Craft:coding` (코딩 에이전트 통합형)**: `1. Analyzer`(Goal 명세 확정) → `2. Coding`(+ `Auto-Checker` 상시 감시) → `3. Local Review`(병렬 교차 검증) → `Review Quiz`(리뷰 점검 퀴즈)를 하나의 수렴 루프로 통합 제공
-- **`/Craft:pre-pr` (PR 직전 Diff 점검형)**: 이미 작성한 코드(`code diff`)를 대상으로 `2. Coding`을 생략하고 `1. Analyzer`(Goal 명세 확인) → **`3. Local Review` (`Goal-Verifier` · `Code-Verifier` 병렬 수행)** → `Review Quiz`(선택)만 즉시 실행
+- **`/Craft:pre-pr` (PR 직전 Diff 점검형)**: 이미 작성한 코드(`code diff`)를 대상으로 `2. Coding`을 생략하고 `1. Analyzer`(Goal 명세 확인) → **`3. Local Review` (`Goal-Verifier` · `Code-Verifier` 병렬 수행)** → `Review Quiz`만 즉시 실행
 
 ### 3.2 단계별 역할 및 Step 속성 분리 (Step Pipeline)
 
