@@ -25,7 +25,7 @@
 
   <!-- Header -->
   <text x="40" y="50" font-size="22" font-weight="700" fill="#0F172A">PR 전 로컬 품질 게이트 (Pre-PR Quality Gate) Flow</text>
-  <text x="40" y="73" font-size="13.5" fill="#475569">확정된 Goal 명세 기반 구현 + 3중 상호보완 검증(기계 · 의도 · AI 교차)으로 GitHub PR 리뷰 병목 해소</text>
+  <text x="40" y="73" font-size="13.5" fill="#475569">확정된 Goal 명세 기반 구현 + 3중 상호보완 검증(기계 · AI 교차 · 개발자 의도)으로 GitHub PR 리뷰 병목 해소</text>
 
   <!-- Top-right Pill -->
   <rect x="1080" y="30" width="320" height="34" rx="17" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
@@ -76,146 +76,145 @@
     <!-- PROMINENT ARTIFACT: Goal 명세 (Contract Backbone)        -->
     <!-- ======================================================= -->
     <!-- Solid Navy Arrow: 1. Analyzer -> Goal 명세 -->
-    <path d="M 272 248 L 272 212 Q 272 204 280 204 L 374 204" fill="none" stroke="#1E3A5F" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+    <path d="M 271 248 L 271 212 Q 271 204 279 204 L 372 204" fill="none" stroke="#1E3A5F" stroke-width="2.2" marker-end="url(#arrowNavy)" />
 
-    <!-- Goal 명세 Artifact Node (x=380..498, y=188..220, center=439,204) -->
+    <!-- Goal 명세 Artifact Node (x=378..494, y=188..220, center=436,204) -->
     <g id="goal-spec-artifact" filter="url(#cardShadow)">
-      <rect x="380" y="188" width="118" height="32" rx="8" fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1.8" />
-      <rect x="396" y="196" width="12" height="15" rx="2" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.6" />
-      <line x1="399" y1="201" x2="405" y2="201" stroke="#1E3A5F" stroke-width="1.3" />
-      <line x1="399" y1="205.5" x2="405" y2="205.5" stroke="#1E3A5F" stroke-width="1.3" />
-      <text x="415" y="209" font-size="12" font-weight="700" fill="#1E3A5F">Goal 명세</text>
+      <rect x="378" y="188" width="116" height="32" rx="8" fill="#F1F5F9" stroke="#1E3A5F" stroke-width="1.8" />
+      <rect x="394" y="196" width="12" height="15" rx="2" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.6" />
+      <line x1="397" y1="201" x2="403" y2="201" stroke="#1E3A5F" stroke-width="1.3" />
+      <line x1="397" y1="205.5" x2="403" y2="205.5" stroke="#1E3A5F" stroke-width="1.3" />
+      <text x="413" y="209" font-size="12" font-weight="700" fill="#1E3A5F">Goal 명세</text>
     </g>
 
     <!-- Solid Navy Arrow: Goal 명세 -> 2. Coding -->
-    <line x1="439" y1="220" x2="439" y2="242" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrowNavy)" />
+    <line x1="436" y1="220" x2="436" y2="242" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrowNavy)" />
 
-    <!-- Solid Navy Arrow: Goal 명세 -> Goal-Verifier (Direct Contract Input, passes cleanly above Intent-Quiz) -->
-    <path d="M 498 204 L 744 204 Q 752 204 752 212 L 752 262 Q 752 270 760 270 L 776 270" fill="none" stroke="#1E3A5F" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+    <!-- Solid Navy Arrow: Goal 명세 -> Goal-Verifier (Short Direct Contract Input) -->
+    <path d="M 494 204 L 546 204 Q 554 204 554 212 L 554 262 Q 554 270 562 270 L 578 270" fill="none" stroke="#1E3A5F" stroke-width="2.2" marker-end="url(#arrowNavy)" />
 
-    <!-- STEP 1: Analyzer (x=210..334, y=248..376, center=272) -->
+    <!-- STEP 1: Analyzer (x=210..332, y=248..376, center=271) -->
     <g filter="url(#cardShadow)">
-      <rect x="210" y="248" width="124" height="128" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
-      <rect x="210" y="248" width="124" height="6" rx="3" fill="#94A3B8" />
+      <rect x="210" y="248" width="122" height="128" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+      <rect x="210" y="248" width="122" height="6" rx="3" fill="#94A3B8" />
     </g>
-    <text x="272" y="278" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">1. Analyzer</text>
-    <rect x="234" y="288" width="76" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8" />
-    <text x="272" y="302" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">Read-Only</text>
-    <text x="272" y="332" font-size="11.5" fill="#1E293B" text-anchor="middle">맥락 · 영향 분석</text>
-    <text x="272" y="354" font-size="11.5" font-weight="600" fill="#1E3A5F" text-anchor="middle">질문 · Goal 확정</text>
+    <text x="271" y="278" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">1. Analyzer</text>
+    <rect x="233" y="288" width="76" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8" />
+    <text x="271" y="302" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">Read-Only</text>
+    <text x="271" y="332" font-size="11.5" fill="#1E293B" text-anchor="middle">맥락 · 영향 분석</text>
+    <text x="271" y="354" font-size="11.5" font-weight="600" fill="#1E3A5F" text-anchor="middle">질문 · Goal 확정</text>
 
     <!-- Arrow 1 -> 2 (Pipeline Flow) -->
-    <line x1="334" y1="312" x2="362" y2="312" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowMuted)" />
+    <line x1="332" y1="312" x2="360" y2="312" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowMuted)" />
 
-    <!-- STEP 2: Coding (x=368..510, y=248..376, center=439) -->
+    <!-- STEP 2: Coding (x=366..506, y=248..376, center=436) -->
     <g filter="url(#cardShadow)">
-      <rect x="368" y="248" width="142" height="128" rx="9" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8" />
-      <rect x="368" y="248" width="142" height="6" rx="3" fill="#1E3A5F" />
+      <rect x="366" y="248" width="140" height="128" rx="9" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8" />
+      <rect x="366" y="248" width="140" height="6" rx="3" fill="#1E3A5F" />
     </g>
-    <text x="439" y="278" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">2. Coding</text>
-    <rect x="405" y="288" width="68" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8" />
-    <text x="439" y="302" font-size="10.5" font-weight="700" fill="#1E3A5F" text-anchor="middle">Write</text>
-    <text x="439" y="332" font-size="11.5" fill="#1E293B" text-anchor="middle">구현 · 단위 테스트 작성</text>
-    <text x="439" y="354" font-size="11" fill="#475569" text-anchor="middle">가정 메모 · Finding 수정</text>
+    <text x="436" y="278" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">2. Coding</text>
+    <rect x="402" y="288" width="68" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8" />
+    <text x="436" y="302" font-size="10.5" font-weight="700" fill="#1E3A5F" text-anchor="middle">Write</text>
+    <text x="436" y="332" font-size="11.5" fill="#1E293B" text-anchor="middle">구현 · 단위 테스트 작성</text>
+    <text x="436" y="354" font-size="11" fill="#475569" text-anchor="middle">가정 메모 · Finding 수정</text>
 
     <!-- ======================================================= -->
     <!-- LAYER 1: Auto-Checker (① 기계적 검증 · 백그라운드 감시)  -->
     <!-- ======================================================= -->
     <!-- Upward feedback-only dashed arrow: Auto-Checker -> 2. Coding -->
-    <line x1="439" y1="406" x2="439" y2="382" stroke="#1E3A5F" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#arrowNavy)" />
+    <line x1="436" y1="406" x2="436" y2="382" stroke="#1E3A5F" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#arrowNavy)" />
 
     <g id="auto-checker-card" filter="url(#cardShadow)">
-      <rect x="352" y="406" width="174" height="82" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 3" />
-      <rect x="362" y="414" width="82" height="17" rx="8.5" fill="#334155" />
-      <text x="403" y="426" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">① 기계적 검증</text>
-      <text x="516" y="426" font-size="9" font-weight="600" fill="#64748B" text-anchor="end">백그라운드</text>
+      <rect x="350" y="406" width="172" height="82" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 3" />
+      <rect x="360" y="414" width="82" height="17" rx="8.5" fill="#334155" />
+      <text x="401" y="426" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">① 기계적 검증</text>
+      <text x="512" y="426" font-size="9" font-weight="600" fill="#64748B" text-anchor="end">백그라운드</text>
 
-      <text x="439" y="449" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">Auto-Checker</text>
-      <text x="439" y="466" font-size="10" fill="#334155" text-anchor="middle">Build · Lint · Type · Test</text>
-      <text x="439" y="480" font-size="8.8" fill="#64748B" text-anchor="middle">Hook·Watcher 트리거 · 실패 시 요약 피드백</text>
+      <text x="436" y="449" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">Auto-Checker</text>
+      <text x="436" y="466" font-size="10" fill="#334155" text-anchor="middle">Build · Lint · Type · Test</text>
+      <text x="436" y="480" font-size="8.6" fill="#64748B" text-anchor="middle">Hook·Watcher 트리거 · 실패 시 요약 피드백</text>
     </g>
 
-    <!-- Arrow: 2. Coding -> Intent-Quiz with 'code diff' pill -->
-    <line x1="510" y1="302" x2="566" y2="302" stroke="#475569" stroke-width="2" marker-end="url(#arrowSlate)" />
-    <rect x="513" y="276" width="50" height="17" rx="8.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.9" />
-    <text x="538" y="288" font-size="9.2" font-weight="700" fill="#1E3A5F" text-anchor="middle">code diff</text>
+    <!-- Fan-out Arrows: 2. Coding -> 3. Local Review with 'code diff' pill -->
+    <line x1="506" y1="310" x2="562" y2="310" stroke="#475569" stroke-width="2" />
+    <line x1="562" y1="296" x2="562" y2="356" stroke="#475569" stroke-width="2" />
+    <line x1="562" y1="296" x2="578" y2="296" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)" />
+    <line x1="562" y1="356" x2="578" y2="356" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)" />
+    <rect x="509" y="284" width="48" height="17" rx="8.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.9" />
+    <text x="533" y="296" font-size="9" font-weight="700" fill="#1E3A5F" text-anchor="middle">code diff</text>
 
     <!-- ======================================================= -->
-    <!-- LAYER 2: Intent-Quiz (② 인간 의도 검증 · 구현 점검 퀴즈) -->
+    <!-- LAYER 2: 3. Local Review (② AI 교차 검증 · 금붕어 검증단) -->
     <!-- ======================================================= -->
-    <g id="intent-quiz-card" filter="url(#cardShadow)">
-      <rect x="572" y="236" width="150" height="148" rx="10" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="5 3" />
-      <rect x="580" y="246" width="92" height="17" rx="8.5" fill="#1E3A5F" />
-      <text x="626" y="258" font-size="8.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">② 개발자 의도 검증</text>
-      <text x="714" y="258" font-size="8.8" font-weight="600" fill="#64748B" text-anchor="end">선택·순차</text>
-
-      <text x="646" y="282" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">Intent-Quiz</text>
-      <text x="646" y="298" font-size="9.8" font-weight="600" fill="#1E3A5F" text-anchor="middle">구현 점검 퀴즈 · Read-Only</text>
-
-      <!-- Mini Interactive Prompt Box -->
-      <rect x="584" y="308" width="124" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="646" y="323" font-size="9.5" font-weight="600" fill="#334155" text-anchor="middle">"핵심 동작 2~3문항</text>
-      <text x="646" y="337" font-size="9.5" font-weight="600" fill="#334155" text-anchor="middle">확인드려도 될까요?"</text>
-
-      <text x="646" y="360" font-size="10" font-weight="700" fill="#1E3A5F" text-anchor="middle">개발자 직접 확인</text>
-      <text x="646" y="374" font-size="9.2" fill="#64748B" text-anchor="middle">의도 · 가정 점검 (스킵 가능)</text>
-    </g>
-
-    <!-- Fan-out Arrows: Intent-Quiz -> 3. Local Review -->
-    <line x1="720" y1="310" x2="756" y2="310" stroke="#475569" stroke-width="2" />
-    <line x1="756" y1="296" x2="756" y2="356" stroke="#475569" stroke-width="2" />
-    <line x1="756" y1="296" x2="776" y2="296" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)" />
-    <line x1="756" y1="356" x2="776" y2="356" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)" />
-    <text x="739" y="302" font-size="8.8" font-weight="700" fill="#475569" text-anchor="middle">확인</text>
-    <text x="739" y="323" font-size="8.2" font-weight="600" fill="#64748B" text-anchor="middle">(스킵)</text>
-
-    <!-- ======================================================= -->
-    <!-- LAYER 3: 3. Local Review (③ AI 교차 검증 · 금붕어 검증단) -->
-    <!-- ======================================================= -->
-    <rect x="770" y="188" width="224" height="214" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" />
-    <text x="782" y="207" font-size="12.5" font-weight="700" fill="#0F172A">3. Local Review</text>
-    <rect x="898" y="193" width="86" height="18" rx="9" fill="#1E3A5F" />
-    <text x="941" y="205.5" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">③ AI 교차 검증</text>
+    <rect x="572" y="188" width="222" height="214" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" />
+    <text x="584" y="207" font-size="12.5" font-weight="700" fill="#0F172A">3. Local Review</text>
+    <rect x="698" y="193" width="86" height="18" rx="9" fill="#1E3A5F" />
+    <text x="741" y="205.5" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">② AI 교차 검증</text>
 
     <!-- External Agent Delegation Pill -->
-    <rect x="782" y="218" width="200" height="20" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9" />
-    <text x="882" y="231.5" font-size="8.8" font-weight="700" fill="#475569" text-anchor="middle">Read-Only · 병렬 · Fresh Context · 외부 위임</text>
+    <rect x="584" y="218" width="198" height="20" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9" />
+    <text x="683" y="231.5" font-size="8.8" font-weight="700" fill="#475569" text-anchor="middle">Read-Only · 병렬 · Fresh Context · 외부 위임</text>
 
     <!-- Verifier Card 1: Goal-Verifier (y=248..312) -->
     <g filter="url(#cardShadow)">
-      <rect x="782" y="248" width="200" height="64" rx="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8" />
-      <rect x="782" y="248" width="6" height="64" rx="3" fill="#1E3A5F" />
+      <rect x="584" y="248" width="198" height="64" rx="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8" />
+      <rect x="584" y="248" width="6" height="64" rx="3" fill="#1E3A5F" />
     </g>
-    <text x="798" y="272" font-size="12.5" font-weight="700" fill="#1E3A5F">Goal-Verifier</text>
-    <rect x="924" y="258" width="50" height="17" rx="8.5" fill="#1E3A5F" />
-    <text x="949" y="270" font-size="8.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">명세 기준</text>
-    <text x="798" y="295" font-size="10" fill="#1E293B">조건별 <tspan font-weight="700" fill="#1E3A5F">합격 · 불합격 · 판정 불가</tspan></text>
+    <text x="600" y="272" font-size="12.5" font-weight="700" fill="#1E3A5F">Goal-Verifier</text>
+    <rect x="724" y="258" width="50" height="17" rx="8.5" fill="#1E3A5F" />
+    <text x="749" y="270" font-size="8.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">명세 기준</text>
+    <text x="600" y="295" font-size="10" fill="#1E293B">조건별 <tspan font-weight="700" fill="#1E3A5F">합격 · 불합격 · 판정 불가</tspan></text>
 
     <!-- Verifier Card 2: Code-Verifier (y=324..386) -->
     <g filter="url(#cardShadow)">
-      <rect x="782" y="324" width="200" height="62" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-      <rect x="782" y="324" width="5" height="62" rx="2.5" fill="#64748B" />
+      <rect x="584" y="324" width="198" height="62" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+      <rect x="584" y="324" width="5" height="62" rx="2.5" fill="#64748B" />
     </g>
-    <text x="798" y="348" font-size="12" font-weight="700" fill="#0F172A">Code-Verifier</text>
-    <text x="798" y="368" font-size="10" fill="#475569">버그 · 보안 · 설계 결함 리뷰</text>
+    <text x="600" y="348" font-size="12" font-weight="700" fill="#0F172A">Code-Verifier</text>
+    <text x="600" y="368" font-size="10" fill="#475569">버그 · 보안 · 설계 결함 리뷰</text>
+
+    <!-- Arrow: 3. Local Review -> Review Quiz -->
+    <line x1="794" y1="310" x2="830" y2="310" stroke="#475569" stroke-width="2" marker-end="url(#arrowSlate)" />
+    <text x="812" y="299" font-size="9.5" font-weight="700" fill="#1E3A5F" text-anchor="middle">Pass</text>
 
     <!-- ======================================================= -->
-    <!-- INTEGRATED FEEDBACK LOOP: Intent-Quiz & Local Review -> 2. Coding -->
+    <!-- LAYER 3: Review Quiz (③ 개발자 의도 검증 · 리뷰 점검 퀴즈) -->
     <!-- ======================================================= -->
-    <!-- Return rail from 3. Local Review -> left -> up at x=540 -> right edge of 2. Coding (y=350) -->
-    <path d="M 882 402 L 882 438 L 548 438 Q 540 438 540 430 L 540 358 Q 540 350 532 350 L 516 350" fill="none" stroke="#1E3A5F" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrowNavy)" />
-    <!-- Branch from Intent-Quiz bottom joining the return rail -->
-    <line x1="646" y1="384" x2="646" y2="438" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="4 3" />
-    <circle cx="646" cy="438" r="3" fill="#1E3A5F" />
+    <g id="review-quiz-card" filter="url(#cardShadow)">
+      <rect x="836" y="236" width="152" height="148" rx="10" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="5 3" />
+      <rect x="844" y="246" width="92" height="17" rx="8.5" fill="#1E3A5F" />
+      <text x="890" y="258" font-size="8.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">③ 개발자 의도 검증</text>
+      <text x="980" y="258" font-size="8.8" font-weight="600" fill="#64748B" text-anchor="end">선택·순차</text>
+
+      <text x="912" y="282" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">Review Quiz</text>
+      <text x="912" y="298" font-size="9.8" font-weight="600" fill="#1E3A5F" text-anchor="middle">리뷰 점검 퀴즈 · Read-Only</text>
+
+      <!-- Mini Interactive Prompt Box -->
+      <rect x="848" y="308" width="128" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="912" y="323" font-size="9.5" font-weight="600" fill="#334155" text-anchor="middle">"핵심 동작 2~3문항</text>
+      <text x="912" y="337" font-size="9.5" font-weight="600" fill="#334155" text-anchor="middle">확인드려도 될까요?"</text>
+
+      <text x="912" y="360" font-size="10" font-weight="700" fill="#1E3A5F" text-anchor="middle">개발자 직접 확인</text>
+      <text x="912" y="374" font-size="9.2" fill="#64748B" text-anchor="middle">의도 · 가정 점검 (스킵 가능)</text>
+    </g>
+
+    <!-- ======================================================= -->
+    <!-- INTEGRATED FEEDBACK LOOP: Local Review & Review Quiz -> 2. Coding -->
+    <!-- ======================================================= -->
+    <!-- Return rail from Review Quiz -> left -> up at x=540 -> right edge of 2. Coding (y=352) -->
+    <path d="M 912 384 L 912 438 L 548 438 Q 540 438 540 430 L 540 360 Q 540 352 532 352 L 512 352" fill="none" stroke="#1E3A5F" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrowNavy)" />
+    <!-- Branch from 3. Local Review bottom joining the return rail -->
+    <line x1="683" y1="402" x2="683" y2="438" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="4 3" />
+    <circle cx="683" cy="438" r="3" fill="#1E3A5F" />
 
     <!-- Feedback Loop Label Pill -->
-    <rect x="658" y="427" width="218" height="22" rx="11" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.1" />
-    <text x="767" y="442" font-size="9.8" font-weight="700" fill="#1E3A5F" text-anchor="middle">의도 불일치 · 미충족 시 재수정 (최대 N회)</text>
+    <rect x="696" y="427" width="206" height="22" rx="11" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.1" />
+    <text x="799" y="442" font-size="9.6" font-weight="700" fill="#1E3A5F" text-anchor="middle">미충족 · 의도 불일치 시 재수정 (최대 N회)</text>
 
     <!-- Pre-PR Shortcut Note inside Gate -->
     <rect x="210" y="496" width="776" height="22" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
     <text x="598" y="511" font-size="10.5" fill="#475569" text-anchor="middle">
-      <tspan font-weight="700" fill="#1E3A5F">Tip.</tspan> <tspan font-weight="700" fill="#0F172A">/Craft:pre-pr</tspan> : 기존 code diff 기준 <tspan font-weight="700" fill="#1E293B">1. Analyzer → Intent-Quiz(선택) → 3. Local Review(병렬)</tspan> 즉시 실행
+      <tspan font-weight="700" fill="#1E3A5F">Tip.</tspan> <tspan font-weight="700" fill="#0F172A">/Craft:pre-pr</tspan> : 기존 code diff 기준 <tspan font-weight="700" fill="#1E293B">1. Analyzer → 3. Local Review(병렬) → Review Quiz(선택)</tspan> 즉시 실행
     </text>
 
     <!-- Arrow inside Client: Local Quality Gate -> PR 준비 -->
@@ -240,8 +239,8 @@
       <line x1="1064" y1="286" x2="1196" y2="286" stroke="#E2E8F0" stroke-width="1" />
 
       <text x="1064" y="310" font-size="11" fill="#1E293B"><tspan font-weight="700" fill="#1E3A5F">✓</tspan> Goal 달성 요약</text>
-      <text x="1064" y="332" font-size="11" fill="#1E293B"><tspan font-weight="700" fill="#1E3A5F">✓</tspan> 작성자 의도 확인</text>
-      <text x="1064" y="354" font-size="11" fill="#1E293B"><tspan font-weight="700" fill="#1E3A5F">✓</tspan> 리뷰 · 테스트 요약</text>
+      <text x="1064" y="332" font-size="11" fill="#1E293B"><tspan font-weight="700" fill="#1E3A5F">✓</tspan> 리뷰 · 테스트 요약</text>
+      <text x="1064" y="354" font-size="11" fill="#1E293B"><tspan font-weight="700" fill="#1E3A5F">✓</tspan> 작성자 의도 확인</text>
 
       <rect x="1068" y="374" width="124" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
       <text x="1130" y="390" font-size="11" font-weight="700" fill="#1E3A5F" text-anchor="middle">Commit · Push</text>
@@ -293,6 +292,6 @@
     <rect x="714" y="576" width="62" height="28" rx="6" fill="#1E3A5F" />
     <text x="745" y="595" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">TO-BE</text>
     <text x="790" y="585" font-size="13" font-weight="700" fill="#0F172A">3중 상호보완 로컬 품질 게이트 통과 후 PR 생성</text>
-    <text x="790" y="605" font-size="12" fill="#334155">① 백그라운드 자동 검증 + ② 의도 점검 퀴즈 + ③ AI 교차 리뷰 → PR 병목 해소</text>
+    <text x="790" y="605" font-size="12" fill="#334155">① 백그라운드 자동 검증 + ② AI 교차 리뷰 + ③ 리뷰 점검 퀴즈 → PR 병목 해소</text>
   </g>
 </svg>
