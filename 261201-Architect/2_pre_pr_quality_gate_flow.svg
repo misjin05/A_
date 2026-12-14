@@ -109,12 +109,12 @@
 
     <!-- STEP 2: Coding (x=366..506, y=248..376, center=436) -->
     <g filter="url(#cardShadow)">
-      <rect x="366" y="248" width="140" height="128" rx="9" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.8" />
-      <rect x="366" y="248" width="140" height="6" rx="3" fill="#1E3A5F" />
+      <rect x="366" y="248" width="140" height="128" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+      <rect x="366" y="248" width="140" height="6" rx="3" fill="#94A3B8" />
     </g>
     <text x="436" y="278" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">2. Coding</text>
     <rect x="402" y="288" width="68" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8" />
-    <text x="436" y="302" font-size="10.5" font-weight="700" fill="#1E3A5F" text-anchor="middle">Write</text>
+    <text x="436" y="302" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">Write</text>
     <text x="436" y="332" font-size="11.5" fill="#1E293B" text-anchor="middle">구현 · 단위 테스트 작성</text>
     <text x="436" y="354" font-size="11" fill="#475569" text-anchor="middle">가정 메모 · Finding 수정</text>
 
@@ -125,7 +125,7 @@
     <line x1="436" y1="406" x2="436" y2="382" stroke="#1E3A5F" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#arrowNavy)" />
 
     <g id="auto-checker-card" filter="url(#cardShadow)">
-      <rect x="350" y="406" width="172" height="82" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 3" />
+      <rect x="350" y="406" width="172" height="82" rx="9" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="5 3" />
       <rect x="360" y="414" width="82" height="17" rx="8.5" fill="#334155" />
       <text x="401" y="426" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">① 기계적 검증</text>
       <text x="512" y="426" font-size="9" font-weight="600" fill="#64748B" text-anchor="end">백그라운드</text>
@@ -146,7 +146,7 @@
     <!-- ======================================================= -->
     <!-- LAYER 2: 3. Local Review (② AI 교차 검증 · 금붕어 검증단) -->
     <!-- ======================================================= -->
-    <rect x="572" y="188" width="222" height="214" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" />
+    <rect x="572" y="188" width="222" height="214" rx="10" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5" />
     <text x="584" y="207" font-size="12.5" font-weight="700" fill="#0F172A">3. Local Review</text>
     <rect x="698" y="193" width="86" height="18" rx="9" fill="#1E3A5F" />
     <text x="741" y="205.5" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">② AI 교차 검증</text>
@@ -181,7 +181,7 @@
     <!-- LAYER 3: Review Quiz (③ 개발자 의도 검증 · 리뷰 점검 퀴즈) -->
     <!-- ======================================================= -->
     <g id="review-quiz-card" filter="url(#cardShadow)">
-      <rect x="836" y="236" width="152" height="148" rx="10" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.6" />
+      <rect x="836" y="236" width="152" height="148" rx="10" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5" />
       <rect x="844" y="246" width="92" height="17" rx="8.5" fill="#1E3A5F" />
       <text x="890" y="258" font-size="8.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">③ 개발자 의도 검증</text>
 
