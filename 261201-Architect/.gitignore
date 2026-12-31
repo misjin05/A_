@@ -1,7 +1,6 @@
 # Excluded per user request
 reference/선배님_reports/
 reference/AISpecialist_report/
-archive/
 
 # OS / Editor
 .DS_Store
